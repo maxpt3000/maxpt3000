@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hello, I'm Maxim 👋
+
+Self-taught Rust developer.
+
+## Learning Projects
+
+- [codecrafters-shell-rust](https://github.com/maxim123/codecrafters-shell-rust) — POSIX shell implementation in Rust
 
 <!--
 **maxpt3000/maxpt3000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
